@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+unstructured
+langchain-chroma
+langchain-text-splitters
+langchain-huggingface
+google-generativeai
+gradio

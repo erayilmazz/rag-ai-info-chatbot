@@ -1,6 +1,0 @@
-gradio
-google-generativeai
-langchain
-langchain-chroma
-sentence-transformers
-chromadb
